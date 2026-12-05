@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Rotas BR Moto</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --primary: #f59e0b;
+      --amber: #fbbf24;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      margin: 0;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 { color: var(--primary); margin-top: 0; margin-bottom: 6px; }
+    .meta { color: var(--subtle); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { color: var(--amber); font-size: 1.2rem; margin-top: 28px; margin-bottom: 8px; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    a { color: var(--primary); }
+    .nav { margin-bottom: 20px; font-size: 0.9rem; }
+    .box {
+      background: rgba(15, 23, 42, 0.7);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="./index.html">← Voltar para Rotas BR Moto</a></div>
+    <h1>Política de Privacidade</h1>
+    <p class="meta">Aplicativo: <strong>Rotas BR Moto</strong> (<code>br.com.rotasbrmoto.app</code>) • Última atualização: 2026</p>
+
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>Rotas BR Moto</strong> coleta,
+      utiliza, armazena e protege os dados dos usuários, em conformidade com a Lei Geral de Proteção
+      de Dados Pessoais (LGPD — Lei nº 13.709/2018) e as políticas do Google Play.
+    </p>
+
+    <h2>1. Dados que coletamos</h2>
+    <ul>
+      <li>
+        <strong>Dados de autenticação (Login com o Google / Firebase Authentication):</strong>
+        quando você entra com sua conta Google, recebemos identificadores básicos fornecidos pelo Google
+        (nome de exibição, endereço de e-mail e identificador único de usuário — UID) exclusivamente para
+        autenticação e identificação no aplicativo.
+      </li>
+      <li>
+        <strong>Dados de roteiros e comboios criados por você:</strong>
+        rotas personalizadas, grupos, checklists e mensagens criadas dentro do aplicativo são armazenados
+        localmente no seu dispositivo (<code>SharedPreferences</code>).
+      </li>
+      <li>
+        <strong>Prompts de geração de roteiros por IA:</strong>
+        quando você utiliza a aba <em>Nova Rota IA</em>, os parâmetros informados (cidade de origem, destino,
+        distância aproximada, intervalo de paradas e estilo do passeio) são enviados ao serviço
+        <strong>Firebase AI / Google Gemini</strong> apenas para gerar a sugestão de roteiro solicitada.
+      </li>
+    </ul>
+
+    <h2>2. Dados que NÃO coletamos</h2>
+    <ul>
+      <li>Não coletamos localização GPS em tempo real nem em segundo plano.</li>
+      <li>Não vendemos, alugamos ou compartilhamos dados pessoais com anunciantes ou corretores de dados.</li>
+      <li>Não exibimos anúncios direcionados nem utilizamos SDKs de rastreamento publicitário.</li>
+    </ul>
+
+    <h2>3. Como utilizamos os dados</h2>
+    <ul>
+      <li>Autenticar sua sessão com segurança por meio do Google Sign-In e Firebase Authentication.</li>
+      <li>Permitir que você crie, salve, visualize e compartilhe seus roteiros motociclísticos e comboios.</li>
+      <li>Gerar sugestões de roteiros sob demanda via Inteligência Artificial (Google Gemini).</li>
+      <li>Abrir trajetos e paradas no Google Maps quando você aciona os botões de navegação.</li>
+    </ul>
+
+    <h2>4. Serviços de terceiros</h2>
+    <p>O aplicativo utiliza os seguintes serviços confiáveis do Google, sujeitos às suas próprias políticas de privacidade:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> (Google Sign-In e Google Maps)</li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a> (Firebase Authentication e Firebase AI)</li>
+    </ul>
+
+    <h2>5. Segurança e retenção dos dados</h2>
+    <p>
+      Toda comunicação de rede com os serviços do Firebase e Google ocorre criptografada via HTTPS/TLS.
+      Os roteiros e comboios permanecem armazenados localmente no seu dispositivo enquanto o aplicativo
+      estiver instalado ou até que você exclua sua conta e dados.
+    </p>
+
+    <h2>6. Conteúdo gerado por Inteligência Artificial</h2>
+    <div class="box">
+      Os roteiros gerados pela funcionalidade <strong>Nova Rota IA</strong> são sugestões automatizadas
+      e podem conter imprecisões. Cabe sempre ao motociclista verificar as condições reais das estradas,
+      clima, sinalização, autonomia da motocicleta e disponibilidade de postos e hospedagens antes de viajar.
+    </div>
+
+    <h2>7. Seus direitos e exclusão de conta (LGPD e Google Play)</h2>
+    <p>
+      Você pode excluir sua conta de autenticação e todos os dados armazenados no dispositivo a qualquer
+      momento diretamente no aplicativo:
+    </p>
+    <ul>
+      <li>Abra o <strong>Rotas BR Moto</strong>, toque no ícone de conta no canto superior direito e selecione <strong>Excluir Conta e Dados</strong>.</li>
+      <li>Você também pode consultar as instruções completas na nossa página de <a href="./delete-account.html">Exclusão de Conta e Dados</a>.</li>
+    </ul>
+
+    <h2>8. Privacidade de crianças e adolescentes</h2>
+    <p>
+      O Rotas BR Moto é voltado a motociclistas e não é direcionado a menores de 13 anos. Não coletamos
+      intencionalmente dados pessoais de crianças.
+    </p>
+
+    <h2>9. Alterações nesta política</h2>
+    <p>
+      Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo
+      ou exigências legais. A data da última atualização estará sempre indicada no topo desta página.
+    </p>
+
+    <h2>10. Contato</h2>
+    <p>
+      Para dúvidas, solicitações sobre seus dados pessoais ou suporte relacionado à privacidade, entre em
+      contato pelo repositório oficial do projeto em
+      <a href="https://github.com/eriksonmoreira-netizen/RotaBR-Moto/issues" target="_blank" rel="noopener">github.com/eriksonmoreira-netizen/RotaBR-Moto</a>
+      ou pelo e-mail de suporte listado na ficha do aplicativo no Google Play.
+    </p>
+  </main>
+</body>
+</html>

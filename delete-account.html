@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exclusão de Conta e Dados — Rotas BR Moto</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --primary: #f59e0b;
+      --danger: #ef4444;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      margin: 0;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 { color: var(--primary); margin-top: 0; margin-bottom: 6px; }
+    .meta { color: var(--subtle); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { color: #fbbf24; font-size: 1.15rem; margin-top: 24px; margin-bottom: 8px; }
+    p, li { color: var(--muted); }
+    ol, ul { padding-left: 22px; }
+    a { color: var(--primary); }
+    .nav { margin-bottom: 20px; font-size: 0.9rem; }
+    .warning {
+      background: rgba(239, 68, 68, 0.12);
+      border-left: 4px solid var(--danger);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="./index.html">← Voltar para Rotas BR Moto</a></div>
+    <h1>Exclusão de Conta e Dados</h1>
+    <p class="meta">Aplicativo: <strong>Rotas BR Moto</strong> (<code>br.com.rotasbrmoto.app</code>)</p>
+
+    <p>
+      Você tem total controle sobre sua conta e seus dados no <strong>Rotas BR Moto</strong>.
+      Abaixo explicamos como solicitar a exclusão imediata pelo próprio aplicativo ou fora dele.
+    </p>
+
+    <h2>Opção 1 — Exclusão imediata pelo aplicativo (Recomendado)</h2>
+    <ol>
+      <li>Abra o aplicativo <strong>Rotas BR Moto</strong> no seu dispositivo Android.</li>
+      <li>Toque no ícone de <strong>Conta</strong> no canto superior direito da tela principal.</li>
+      <li>Selecione a opção <strong>Excluir Conta e Dados</strong>.</li>
+      <li>Leia o aviso e toque em <strong>Excluir Permanentemente</strong>.</li>
+    </ol>
+
+    <h2>Opção 2 — Solicitação via Web / Suporte (caso já tenha desinstalado o app)</h2>
+    <p>
+      Se você não tiver mais acesso ao aplicativo instalado, pode solicitar a remoção definitiva
+      da sua conta de autenticação Firebase informando o e-mail Google utilizado no login através do
+      e-mail de contato do desenvolvedor listado na página do <strong>Rotas BR Moto</strong> na Google Play Store,
+      ou abrindo uma solicitação privada/suporte junto ao desenvolvedor. As solicitações são processadas em até 7 dias úteis.
+    </p>
+
+    <h2>Quais dados são excluídos?</h2>
+    <ul>
+      <li><strong>Conta de autenticação (Firebase Authentication):</strong> UID, nome e endereço de e-mail vinculados ao login Google são removidos permanentemente.</li>
+      <li><strong>Dados locais no dispositivo:</strong> todas as rotas personalizadas, grupos, checklists e mensagens salvas no aplicativo são apagados imediatamente.</li>
+    </ul>
+
+    <h2>Quais dados podem ser retidos?</h2>
+    <p>
+      Não mantemos cópias de backup de dados pessoais de contas excluídas em nossos servidores.
+      Logs técnicos anônimos de infraestrutura do Google/Firebase seguem os prazos padrão de retenção de segurança do provedor.
+    </p>
+
+    <div class="warning">
+      <strong>Atenção:</strong> a exclusão da conta e dos dados locais é irreversível. Caso deseje voltar a usar o aplicativo no futuro, será necessário criar uma nova sessão com sua conta Google.
+    </div>
+
+    <p>Consulte também nossa <a href="./privacy-policy.html">Política de Privacidade</a>.</p>
+  </main>
+</body>
+</html>
